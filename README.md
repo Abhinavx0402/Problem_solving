@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2164-sort-even-and-odd-indices-independently](https://github.com/Abhinavx0402/Problem_solving/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Abhinavx0402/Problem_solving/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2404-most-frequent-even-element](https://github.com/Abhinavx0402/Problem_solving/tree/master/2404-most-frequent-even-element) |
+| [2465-number-of-distinct-averages](https://github.com/Abhinavx0402/Problem_solving/tree/master/2465-number-of-distinct-averages) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Abhinavx0402/Problem_solving/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Abhinavx0402/Problem_solving/tree/master/3718-smallest-missing-multiple-of-k) |
 ## Hash Table
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1331-rank-transform-of-an-array](https://github.com/Abhinavx0402/Problem_solving/tree/master/1331-rank-transform-of-an-array) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Abhinavx0402/Problem_solving/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2404-most-frequent-even-element](https://github.com/Abhinavx0402/Problem_solving/tree/master/2404-most-frequent-even-element) |
+| [2465-number-of-distinct-averages](https://github.com/Abhinavx0402/Problem_solving/tree/master/2465-number-of-distinct-averages) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Abhinavx0402/Problem_solving/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Abhinavx0402/Problem_solving/tree/master/3718-smallest-missing-multiple-of-k) |
 ## Math
@@ -116,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0905-sort-array-by-parity](https://github.com/Abhinavx0402/Problem_solving/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/Abhinavx0402/Problem_solving/tree/master/0977-squares-of-a-sorted-array) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Abhinavx0402/Problem_solving/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [2465-number-of-distinct-averages](https://github.com/Abhinavx0402/Problem_solving/tree/master/2465-number-of-distinct-averages) |
 ## Sorting
 |  |
 | ------- |
@@ -135,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1331-rank-transform-of-an-array](https://github.com/Abhinavx0402/Problem_solving/tree/master/1331-rank-transform-of-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Abhinavx0402/Problem_solving/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/Abhinavx0402/Problem_solving/tree/master/2164-sort-even-and-odd-indices-independently) |
+| [2465-number-of-distinct-averages](https://github.com/Abhinavx0402/Problem_solving/tree/master/2465-number-of-distinct-averages) |
 ## Sliding Window
 |  |
 | ------- |
